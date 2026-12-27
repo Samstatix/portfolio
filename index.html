@@ -1,87 +1,147 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090c0f"><meta name="description" content="Saymon Hasan — software, cybersecurity, music, writing, research and creative work.">
-<title>Sam — A collection of things I've made</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<style>:root{--bg:#090c0f;--panel:#11191d;--text:#edf1ef;--muted:#9aa7a7;--dim:#687678;--accent:#39d5d0;--line:rgba(218,239,235,.13);--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--mono:"DM Mono",monospace}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:85px}body{background:var(--bg);color:var(--text);font:15px/1.7 var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 64px));margin:auto}.topbar{height:76px;position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:0 max(32px,calc((100vw - 1160px)/2));background:rgba(9,12,15,.9);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.logo{font-size:28px;font-weight:700;letter-spacing:-2px}.logo span,.cyber span,.prop span{color:var(--accent)}nav{display:flex;align-items:center;gap:25px}nav a{font-size:12px;color:#b8c2c0}nav a:hover{color:var(--accent)}nav .nav-cta{border:1px solid #39d5d066;padding:8px 13px;color:var(--text)}.menu{display:none;background:none;color:white;border:0;font-size:23px}.hero{min-height:680px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:20px;position:relative;padding:70px 0 100px}.eyebrow,.micro,.hero-foot,.art small,.project small,.project-meta label,.tags,.soon,.band-foot,.tile>small,.tile>span,.research-list small,.social,.footer small,.mini-cover span,.mini-cover small{font:9px var(--mono);letter-spacing:1.3px;color:var(--muted)}.eyebrow{color:#c0ceca}.eyebrow i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:9px;box-shadow:0 0 12px var(--accent)}h1{font-size:clamp(48px,6.4vw,82px);line-height:1.08;letter-spacing:-4px;margin:26px 0;font-weight:600}h1 em,h2 em,h3 em{font:italic 500 1em var(--serif);color:var(--accent)}.lead{font-size:17px;color:#aeb9b7;max-width:530px;line-height:1.85}.actions{display:flex;align-items:center;gap:26px;margin-top:32px}.button{display:inline-block;background:var(--accent);color:#071011;padding:12px 18px;font-size:12px;font-weight:700;transition:.2s}.button:hover{transform:translateY(-3px);box-shadow:0 10px 30px #39d5d033}.underlink,.textlink{font-size:12px;border-bottom:1px solid #39d5d088;padding-bottom:4px}.micro{margin-top:65px}.hero-visual{height:430px;display:grid;place-items:center;position:relative}.orbit{position:absolute;border:1px solid #39d5d044;border-radius:50%}.o1{width:350px;height:190px;transform:rotate(-28deg)}.o2{width:420px;height:280px;transform:rotate(50deg);border-color:#dce6e022}.monogram{width:225px;height:225px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#284448,#101d21 60%,#080d10);border:1px solid #39d5d055;box-shadow:0 0 90px #39d5d01c;font-size:100px;font-weight:600;letter-spacing:-10px;z-index:1}.monogram span{color:var(--accent)}.hero-visual small{position:absolute;top:45px;right:0}.hero-visual>b{position:absolute;bottom:55px;left:15px;color:var(--accent);font-size:25px}.hero-foot{position:absolute;bottom:20px;left:0;right:0;border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between}.section{padding:95px 0}.about{border-top:1px solid var(--line)}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:70px;margin-top:22px}.two-col h2,.section-head h2{font-size:clamp(38px,4.5vw,58px);line-height:1.15;letter-spacing:-2px}.two-col>div{max-width:500px;color:var(--muted)}.two-col .lead{font-size:19px;color:var(--text);margin-bottom:10px}.two-col .underlink{display:inline-block;margin-top:18px}.chips,.tags{display:flex;flex-wrap:wrap;gap:9px}.chips{margin-top:50px}.chips span,.tags span{border:1px solid var(--line);padding:6px 9px;font-size:9px;color:#a9b5b2}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:40px}.section-head h2{margin-top:12px}.section-head>p{max-width:320px;color:var(--muted);font-size:13px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:45px 24px}.project{min-width:0}.art{height:260px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;border:1px solid var(--line)}.art>small{position:absolute;top:15px;left:17px;z-index:2;font-size:8px}.art>strong{font-size:54px;line-height:.92;letter-spacing:-3px;z-index:1}.art>b{position:absolute;right:15px;bottom:12px;font-size:22px;color:var(--accent)}.cyber{background:radial-gradient(ellipse at 70% 40%,#1c5353,#10292d 48%,#091316)}.cyber-ring{position:absolute;width:220px;height:220px;border:1px solid #39d5d055;border-radius:50%;box-shadow:0 0 0 25px #39d5d009,0 0 0 55px #39d5d008}.collab{background:linear-gradient(140deg,#242039,#151827 55%,#101318)}.collab strong{font-size:34px;line-height:.95;text-align:center}.bubbles i{position:absolute;width:110px;height:110px;border-radius:50%;border:1px solid #39d5d077;background:radial-gradient(circle at 35% 30%,#39d5d066,transparent 70%);mix-blend-mode:screen}.bubbles i:nth-child(1){transform:translate(-45px,-15px)}.bubbles i:nth-child(2){transform:translate(45px,-15px);border-color:#be8cff99}.bubbles i:nth-child(3){transform:translate(0,50px);border-color:#ebaa8288}.prop{background:linear-gradient(135deg,#252b2b,#111a1c)}.project-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:17px}.project-meta small{color:var(--accent);font-size:8px}.project h3{font-size:24px;margin-top:3px}.project-meta label{border:1px solid var(--line);padding:4px 7px;font-size:8px;white-space:nowrap}.project>p{font-size:13px;color:var(--muted);margin:12px 0}.tags{gap:6px}.tags span{font-size:8px;padding:4px 7px}.textlink{display:inline-block;margin-top:14px}.textlink:hover{color:var(--accent)}.more{min-height:260px;border:1px dashed #39d5d055;padding:32px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;background:#39d5d008}.more .plus{font-size:34px;color:var(--accent)}.more>small{font:9px var(--mono);color:var(--accent);letter-spacing:1px}.more h3{font-size:26px;margin:6px 0}.more p{font-size:13px;color:var(--muted)}.band{background:#101619;border-block:1px solid var(--line);padding:90px 0}.music{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:65px;padding:35px 0}.vinyl{width:265px;height:265px;border-radius:50%;margin:auto;background:repeating-radial-gradient(circle,#111 0 2px,#252a2a 3px,#111 4px);border:1px solid #343d3c;display:grid;place-items:center;box-shadow:0 20px 50px #0007;transform:rotate(-15deg)}.label{width:90px;height:90px;border-radius:50%;background:var(--accent);color:#071011;display:grid;place-content:center;text-align:center;font:10px var(--mono);line-height:1.2}.label b{font:30px var(--serif)}.music h3{font-size:44px;line-height:1.08;margin:12px 0 17px}.music p{font-size:13px;color:var(--muted);max-width:460px}.soon{display:inline-block;margin-top:20px;padding:8px 10px;border:1px solid #39d5d055;color:var(--accent)}.band-foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px}.novel-card{display:grid;grid-template-columns:260px 1fr 25px;gap:45px;align-items:center;padding:30px;border:1px solid var(--line);background:linear-gradient(120deg,#122023,#0c1114);transition:.25s}.novel-card:hover{border-color:#39d5d077;transform:translateY(-3px)}.mini-cover{height:300px;width:210px;margin:auto;background:linear-gradient(145deg,#1b3437,#0c171b);border:1px solid #39d5d066;box-shadow:15px 18px 35px #0008;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:28px 12px;outline:1px solid #39d5d033;outline-offset:-10px}.mini-cover span,.mini-cover small{font-size:7px;color:#c1d1cb}.mini-cover strong{font:37px/.95 var(--serif);letter-spacing:1px}.novel-copy h3{font-size:40px;margin:10px 0}.novel-copy p{color:var(--muted);max-width:570px;font-size:14px}.novel-arrow{font-size:24px;color:var(--accent)}.note{font-size:11px;color:var(--dim);margin-top:15px}.creative-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:14px}.tile{height:310px;padding:18px;position:relative;overflow:hidden;border:1px solid var(--line)}.tile>small{position:relative;z-index:1}.tile h3{position:absolute;left:20px;bottom:44px;font-size:24px;line-height:1.05}.tile>span{position:absolute;bottom:17px;left:20px;font-size:8px}.t1{background:linear-gradient(145deg,#18383a,#10191d)}.shape{position:absolute;width:200px;height:200px;right:-15px;top:35px;border-radius:48% 52% 65% 35%;background:radial-gradient(circle at 35% 35%,#78e0c9,#267f7d 40%,#132c31 75%)}.t2{background:linear-gradient(145deg,#29233a,#171522)}.t2 strong{position:absolute;top:65px;left:28px;font-size:34px;line-height:.95}.t2 strong em{color:#c3a7f5}.t3{background:linear-gradient(145deg,#343025,#191b19)}.rings{position:absolute;inset:60px 10px;display:grid;place-items:center}.rings i{position:absolute;width:100px;height:100px;border:1px solid #c2a878;border-radius:50%}.rings i:nth-child(2){transform:translate(30px,18px);border-color:#e5d8bb}.rings i:nth-child(3){transform:translate(-30px,18px);border-color:#7b927c}.research-list{border-top:1px solid var(--line)}.research-list>a,.research-list>div{display:grid;grid-template-columns:55px 1fr 25px;gap:15px;align-items:center;padding:24px 5px;border-bottom:1px solid var(--line)}.research-list>a:hover{background:#39d5d008}.research-list>*>span{font:11px var(--mono);color:var(--accent)}.research-list small{font-size:8px;color:var(--accent)}.research-list h3{font-size:18px;font-weight:500;margin:4px 0}.research-list p{font-size:12px;color:var(--muted)}.research-list b{font-size:20px;color:var(--accent);text-align:right}.research-list>div b{color:var(--dim)}.contact{padding:100px 0 80px;border-top:1px solid var(--line)}.contact h2{font-size:clamp(45px,6vw,74px);line-height:1.08;letter-spacing:-3px;margin:20px 0}.contact>p:not(.eyebrow){color:var(--muted)}.contact .button{margin-top:25px}.social{display:flex;flex-wrap:wrap;gap:25px;margin-top:75px;padding-top:18px;border-top:1px solid var(--line)}.social a:hover{color:var(--accent)}.footer{min-height:85px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}.footer small{font-size:8px}.footer>a:last-of-type{font:9px var(--mono)}.footer>a:hover{color:var(--accent)}
-@media(max-width:850px){nav{gap:13px}nav a{font-size:10px}.hero-visual{transform:scale(.85)}}
-@media(max-width:680px){.wrap{width:calc(100% - 40px)}.topbar{height:66px;padding:0 20px}.menu{display:block}nav{display:none;position:absolute;top:66px;left:0;right:0;padding:14px 20px;background:#0d1316;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:10px 4px;border-bottom:1px solid var(--line);font-size:13px}.hero{grid-template-columns:1fr;padding:75px 0 80px}.hero h1{font-size:clamp(46px,12vw,65px);letter-spacing:-3px}.lead{font-size:15px}.hero-visual{height:300px;transform:scale(.76);margin:-5px 0}.hero-foot{font-size:8px}.section{padding:70px 0}.two-col{grid-template-columns:1fr;gap:20px}.two-col h2,.section-head h2{font-size:42px}.chips{margin-top:30px}.section-head{display:block;margin-bottom:28px}.section-head>p{margin-top:12px}.cards{grid-template-columns:1fr;gap:35px}.art{height:230px}.band{padding:70px 0}.music{grid-template-columns:1fr;gap:28px}.vinyl{width:220px;height:220px}.music h3{font-size:39px}.band-foot{font-size:8px;gap:10px}.novel-card{grid-template-columns:1fr;gap:25px;padding:22px}.mini-cover{height:270px;width:190px}.novel-copy h3{font-size:35px}.novel-arrow{display:none}.creative-grid{grid-template-columns:1fr}.tile{height:260px}.research-list>a,.research-list>div{grid-template-columns:30px 1fr 20px;gap:8px}.research-list h3{font-size:16px}.contact{padding:70px 0}.contact h2{font-size:47px}.social{gap:16px;margin-top:55px}.footer{padding:18px 0;display:grid;grid-template-columns:1fr 1fr}.footer small:nth-child(2){text-align:right}.footer>a:last-of-type{text-align:right}.footer small:last-child{text-align:right}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-
-/* Supplied novel cover artwork */
-.mini-cover{padding:0;outline:0;overflow:hidden;background:#071d1b}.mini-cover img{display:block;width:100%;height:100%;object-fit:cover}.novel-card{grid-template-columns:260px 1fr 25px}
-
-
-/* --- Launch layout safeguards: keep the hero legible and fully composed --- */
-html, body { width:100%; min-width:320px; }
-body { font-size:16px; }
-.topbar { min-height:76px; }
-.hero {
-  width:min(1160px, calc(100% - 64px));
-  min-height:680px;
-  display:grid;
-  grid-template-columns:minmax(0, 1.05fr) minmax(320px, .95fr);
-  align-items:center;
-  gap:36px;
-  padding:72px 0 100px;
+<meta name="theme-color" content="#0b0e13"><title>Saymon Hasan · Sam Statix</title>
+<meta name="description" content="Sam Statix — software, games, music, artwork and books by Saymon Hasan.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#f2eadc;--warm:#f09a64;--muted:#c1b9b2;--line:#ffffff24}
+html{background:#0b0e13;color:var(--ink);scroll-behavior:smooth;scroll-padding-top:80px}
+body,h1,h2,h3,p{margin:0}
+body{font:17px/1.7 Arial,sans-serif}
+a{color:inherit;text-decoration:none;transition:color .25s,background .25s,transform .35s}
+a:hover,summary:hover,nav a.active{color:var(--warm)}
+:focus-visible{outline:2px solid var(--warm);outline-offset:6px}
+header{position:sticky;top:0;z-index:5;background:#0b0e13f5;border-bottom:1px solid var(--line)}
+nav,.links,.actions,footer{display:flex;align-items:center;flex-wrap:wrap;gap:20px}
+nav,.wrap,footer{width:min(84%,1240px);margin:auto}
+nav{justify-content:space-between;min-height:74px}
+nav a,small,.btn,.links a,footer,button{font:600 12px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em}
+nav a{color:#d5cfca;padding:10px 0}
+small{display:block;color:var(--warm);letter-spacing:.21em}
+#motion:not([hidden]){display:inline-block;font-size:10px;color:var(--muted);cursor:pointer;padding:5px 0}button{display:none;background:none;border:0;color:inherit}
+.hero{background:radial-gradient(ellipse at 78% 44%,#63312388,transparent 39%),linear-gradient(130deg,#0c1017,#14151b 60%,#100f12);border-bottom:1px solid var(--line)}
+.hero .wrap,.split{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:6vw}
+.hero .wrap{min-height:clamp(620px,calc(100svh - 75px),990px);padding-block:65px}
+h1,h2,h3,summary,.role{font-family:Georgia,'Times New Roman',serif}
+h1,h2{letter-spacing:-.055em;line-height:.94;margin:20px 0}
+h1{font-size:clamp(72px,10.8vw,164px);text-transform:uppercase}
+h1 span{color:#de7449}
+h2{font-size:clamp(44px,5.6vw,90px)}
+h3,summary,.role{font-size:clamp(24px,2.5vw,40px);line-height:1.2;font-weight:400}
+.role{color:#eeb48b;min-height:1.25em}
+p{color:var(--muted);max-width:49ch;margin:20px 0}
+.actions{gap:12px;margin:32px 0}
+.btn{border:1px solid #ffffff42;padding:15px 20px;font-size:11px}
+.btn:first-child{background:linear-gradient(110deg,#913b25,#bf502b);border-color:#d47648;color:white}
+.btn:hover{transform:translateY(-3px);border-color:var(--warm)}
+.links a{font-size:11px;color:#bdb6ac}
+.links a:hover{color:var(--warm)}
+.feature{display:grid;justify-items:center;text-align:center;gap:24px}
+.feature img{width:min(24vw,360px,41vh);height:auto;box-shadow:-10px 15px 55px #0009;transform:perspective(1000px) rotateY(-9deg);transition:transform .65s}
+.feature:hover img{transform:perspective(1000px) translateY(-7px)}
+.feature small{font-size:10px}
+section.wrap,.band,footer{padding-block:clamp(65px,8vw,130px)}
+.band{background:#13161c;border-block:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr 1.35fr;align-items:center;gap:5vw;padding:30px 0;border-top:1px solid var(--line)}
+.row p{margin:0;font-size:16px}
+.row small{font-size:10px;margin-bottom:8px}
+a.row:hover{transform:translateX(6px)}
+#projects h2{margin-bottom:46px}
+#writing img{width:min(75%,320px);justify-self:center;box-shadow:0 15px 45px #0008}
+#writing{background:linear-gradient(110deg,#101b1c,#101318 65%)}
+.interests h3{border-top:1px solid var(--line);padding:20px 0}details{border-top:1px solid var(--line);padding-block:23px}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';float:right;color:var(--warm)}
+details[open] summary:after{content:'−'}
+footer{justify-content:space-between}
+footer a{overflow-wrap:anywhere}
+@keyframes enter{from{opacity:0;transform:translateY(15px)}}
+@media(prefers-reduced-motion:no-preference){.intro,.feature,.show,details[open] p{animation:enter .7s ease-out both}.feature{animation-delay:.14s}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:900px){nav,.wrap,footer{width:89%}nav a{font-size:10px}.hero .wrap,.split{gap:4vw}.btn{padding:13px;letter-spacing:.08em}}
+@media(max-width:740px){
+nav{min-height:60px;gap:0;justify-content:space-between}
+nav button{display:block;cursor:pointer;padding:15px 0}
+nav:not(.open) a:not(:first-child){display:none}
+nav.open a:not(:first-child){width:100%;order:2;padding:12px 0}
+.hero .wrap,.split,.row{grid-template-columns:1fr}
+.hero .wrap{gap:70px;padding-block:65px}
+.hero{background:radial-gradient(ellipse at 52% 78%,#532b22aa,transparent 41%),#0e1118}
+h1{font-size:20vw}
+.feature img{width:min(58vw,300px)}
+.row{gap:14px}
+.links{gap:14px}.links a{font-size:10px}
+.actions{gap:9px}.btn{font-size:10px}
+#writing img{width:56%;margin-bottom:25px}
 }
-.hero-copy { display:block; min-width:0; max-width:650px; position:relative; z-index:2; }
-.hero h1 {
-  display:block;
-  max-width:720px;
-  font-family:var(--sans);
-  font-size:clamp(3rem, 6vw, 5.125rem) !important;
-  line-height:1.08 !important;
-  letter-spacing:-.055em !important;
-  font-weight:600;
-  margin:26px 0;
-}
-.hero .lead { display:block; max-width:530px; font-size:17px; line-height:1.85; }
-.hero-visual {
-  display:grid !important;
-  visibility:visible !important;
-  opacity:1 !important;
-  min-width:0;
-  min-height:430px;
-  height:430px;
-  place-items:center;
-  position:relative;
-}
-.hero-visual .monogram { width:225px; height:225px; font-size:100px; }
-.hero-foot { display:flex; }
-@media (max-width:850px) and (min-width:681px) {
-  .hero { grid-template-columns:minmax(0,1fr) minmax(250px,.8fr); gap:12px; }
-  .hero h1 { font-size:clamp(2.8rem,6vw,4.3rem) !important; }
-  .hero-visual { transform:scale(.82); }
-}
-@media (max-width:680px) {
-  .hero { width:calc(100% - 40px); min-height:0; grid-template-columns:1fr; padding:72px 0 82px; }
-  .hero h1 { font-size:clamp(2.8rem,12vw,4.1rem) !important; }
-  .hero-visual { min-height:300px; height:300px; transform:scale(.76); margin:-5px 0; }
-}
-
-
-.hero-visual .monogram{display:flex;align-items:center;justify-content:center;padding-right:10px}
-.hero-visual{pointer-events:none}
-@media(max-width:800px){.novel-card{grid-template-columns:minmax(0,1fr)}.novel-arrow{display:none}.mini-cover img{max-width:100%}.novel-copy h3{font-size:32px}}
-@media(prefers-reduced-motion:no-preference){.hero-copy{animation:enter .6s ease-out}@keyframes enter{from{opacity:0;transform:translateY(10px)}}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
-</style></head><body>
-<header class="topbar"><a class="logo" href="#home">sam<span>.</span></a><button class="menu" aria-label="Open navigation" aria-expanded="false">☰</button><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#music">Music</a><a href="#writing">Writing</a><a href="#creative">Creative</a><a href="#research">Research</a><a class="nav-cta" href="#contact">Contact ↗</a></nav></header>
+</style></head>
+<body id="home">
+<header><nav aria-label="Main"><a class="active" href="#home">Home</a><button aria-expanded="false">Menu +</button>
+<a href="#projects">Things I did</a><a href="#writing">Books</a><a href="#creative">Artwork</a><a href="#music">Music</a><a href="#merch">Merch</a><a href="#sports">Interests</a><a href="#contact">Contact</a></nav></header>
 <main>
-<section class="hero wrap" id="home"><div class="hero-copy"><p class="eyebrow"><i></i> PERSONAL PORTFOLIO · BANGLADESH</p><h1>Saymon <em>Hasan</em></h1><p class="lead">I work on software and cybersecurity projects, make music and write fiction.</p><div class="actions"><a class="button" href="#projects">Explore my work ↘</a><a class="underlink" href="veil-of-the-unlived.html">Veil of the Unlived ↗</a></div><div class="micro">SOFTWARE · SOUND · STORIES</div></div><div class="hero-visual"><div class="orbit o1"></div><div class="orbit o2"></div><div class="monogram">S<span>.</span></div></div><div class="hero-foot"><span>SAM STATIX</span><span>SCROLL TO EXPLORE ↓</span></div></section>
-<section class="wrap about section" id="about"><p class="eyebrow">A QUICK INTRODUCTION</p><div class="two-col"><h2>About <em>me.</em></h2><div><p class="lead">I’m Saymon, also known as Sam Statix.</p><p>My current projects include CyberBreach, the game <a href="https://breakingpointgame.netlify.app/" style="color:var(--accent)">Breaking Point ↗</a> and my novel <a href="veil-of-the-unlived.html" style="color:var(--accent)">Veil of the Unlived</a>.</p><a class="underlink" href="https://github.com/Samstatix" target="_blank" rel="noreferrer">Find me on GitHub ↗</a></div></div><div class="chips"><span>DEVELOPMENT</span><span>CYBERSECURITY</span><span>MUSIC</span><span>WRITING</span><span>DESIGN</span><span>RESEARCH</span></div></section>
-<section class="wrap section" id="projects"><div class="section-head"><div><p class="eyebrow">01 — DEVELOPMENT</p><h2>Selected <em>projects.</em></h2></div><p>Experiments, products, and ideas turned into something tangible.</p></div><div class="cards">
-<article class="project"><a class="art cyber" href="https://github.com/Samstatix/CyberBreach" target="_blank" rel="noreferrer"><small>CYBERSECURITY / LEARNING PLATFORM</small><div class="cyber-ring"></div><strong>CYBER<br>BREACH<span>.</span></strong><b>↗</b></a><div class="project-meta"><div><small>INDEPENDENT PRODUCT</small><h3>CyberBreach</h3></div><label>Active development</label></div><p>A cybersecurity learning platform built to take learners from fundamentals to hands-on practice through guided courses, CTF challenges, browser labs, incident-response scenarios, teams, and competitions.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span></div><a class="textlink" href="https://github.com/Samstatix/CyberBreach" target="_blank" rel="noreferrer">Explore repository ↗</a></article>
-<article class="project"><a class="art collab" href="https://github.com/Samstatix" target="_blank" rel="noreferrer"><small>COLLABORATION / EXPERIMENT</small><div class="bubbles"><i></i><i></i><i></i></div><strong>collab<br>circle.</strong><b>↗</b></a><div class="project-meta"><div><small>PROJECT</small><h3>CollabCircle</h3></div><label>In development</label></div><p>A collaborative project exploring how people coordinate, exchange ideas, and build together. More about its approach, development, and outcomes will be shared as the project takes shape.</p><div class="tags"><span>Collaboration</span><span>Experimentation</span></div><a class="textlink" href="https://github.com/Samstatix" target="_blank" rel="noreferrer">Project updates ↗</a></article>
-<article class="project"><a class="art prop" href="https://github.com/Samstatix/PropCorp" target="_blank" rel="noreferrer"><small>SOFTWARE / WEB APPLICATION</small><strong>PROP<br>CORP<span>_</span></strong><b>↗</b></a><div class="project-meta"><div><small>SOFTWARE PROJECT</small><h3>PropCorp</h3></div><label>Repository</label></div><p>A software project with a Python server, SQL database components, and a web interface.</p><div class="tags"><span>Python</span><span>SQL</span><span>Web</span></div><a class="textlink" href="https://github.com/Samstatix/PropCorp" target="_blank" rel="noreferrer">Explore repository ↗</a></article>
-<article class="project more" id="game"><small>GAME · IN DEVELOPMENT</small><h3>Breaking Point</h3><p>A dark fantasy roguelike RPG set in a tower that changes with each climb.</p><a class="textlink" href="https://breakingpointgame.netlify.app/">Visit the game ↗</a></article>
+<section class="hero"><div class="wrap">
+<div class="intro" id="about"><small>Saymon Hasan &nbsp; / &nbsp; Bangladesh</small>
+<h1>Hey, I’m<br>Sam<span>.</span></h1>
+<div class="role">Developer</div><button id="motion" hidden>Pause</button>
+<p>I study computer science and engineering at IUBAT. I make games, write fiction and play music. In my free time, I play basketball and chess.</p>
+<div class="actions"><a class="btn" href="#projects">Things I did ↓</a><a class="btn" href="https://breakingpointgame.netlify.app/">Breaking Point ↗</a></div>
+<div class="links"><a href="https://github.com/Samstatix">GitHub</a><a href="https://www.linkedin.com/in/saymon-hasan-472a802b9/">LinkedIn</a><a href="https://www.instagram.com/sam.statix/">Instagram</a><a href="mailto:hasansaymon819@gmail.com">Email</a></div></div>
+<a class="feature" href="veil-of-the-unlived.html"><img src="assets/veil-cover-arches.webp?v=original" alt="Veil of the Unlived — What We Become Eventually"><small>Novel &nbsp; / &nbsp; Releasing soon ↗</small></a>
 </div></section>
-<section class="band" id="music"><div class="wrap"><div class="section-head"><div><p class="eyebrow">02 — MADE OF SOUND</p><h2>Music & <em>audio.</em></h2></div><p>Songs, sounds, collaborations, and pieces that deserve a place of their own.</p></div><div class="music"><div class="vinyl"><div class="label">SIDE<br><b>A</b></div></div><div><small class="eyebrow">THE LISTENING ROOM</small><h3>Recordings</h3><span class="soon">TRACKLIST / COMING SOON</span></div></div><div class="band-foot"><span>ORIGINALS · COLLABORATIONS · PRODUCTION</span><span>VOLUME 001 — TBA</span></div></div></section>
-<section class="wrap section" id="writing"><div class="section-head"><div><p class="eyebrow">03 — WORLDS & WORDS</p><h2>Books & <em>writing.</em></h2></div><p></p></div><a class="novel-card" href="veil-of-the-unlived.html"><div class="mini-cover"><img src="assets/veil-cover-arches.webp?v=original" alt="Veil of the Unlived — cover artwork with a golden sun framed by three arches"></div><div class="novel-copy"><small class="eyebrow">FEATURED NOVEL · RELEASING SOON</small><h3>Veil of the <em>Unlived.</em></h3><p>A story about memory, identity, grief, and the things we cannot bring back. Step behind the veil — without knowing what waits on the other side.</p><span class="soon">DISCOVER THE NOVEL ↗</span></div><span class="novel-arrow">↗</span></a><p class="note"><a href="early-access.html">Early access ↗</a> &nbsp; · &nbsp; <a href="veil-of-the-unlived.html#dedication">Dedication ↗</a></p></section>
-<section class="wrap section" id="creative"><div class="section-head"><div><p class="eyebrow">04 — VISUAL EXPERIMENTS</p><h2>Art, design & <em>everything else.</em></h2></div><p>A home for visual ideas, posters, graphics, concepts, and things made just to see what happens.</p></div><div class="creative-grid"><div class="tile t1"><small>01 / VISUALS</small><div class="shape"></div><h3>Artwork &<br>experiments</h3><span>ILLUSTRATION · DIGITAL ART</span></div><div class="tile t2"><small>02 / DESIGN</small><strong>FORM<br>FOLLOWS<br><em>FEELING.</em></strong><h3>Graphic design</h3><span>POSTERS · LAYOUT · BRANDING</span></div><div class="tile t3"><small>03 / OBJECTS</small><div class="rings"><i></i><i></i><i></i></div><h3>Other creations</h3><span>CONCEPTS · MERCH · ODDITIES</span></div></div><p class="note">A growing collection of visual experiments, design work, and finished pieces. Selected works will be added as the gallery takes shape.</p></section>
-<section class="wrap section" id="research"><div class="section-head"><div><p class="eyebrow">05 — QUESTIONS WORTH ASKING</p><h2>Research & <em>ideas.</em></h2></div><p>A record of the questions I explore, the things I investigate, and what I learn along the way.</p></div><div class="research-list"><a href="https://github.com/Samstatix/CyberBreach" target="_blank" rel="noreferrer"><span>01</span><div><small>CYBERSECURITY</small><h3>Building accessible, practical security learning</h3><p>Learning design, browser-based practice, CTF challenges, and defensive thinking.</p></div><b>↗</b></a><div><span>02</span><div><small>TECHNICAL RESEARCH</small><h3>Experiments, notes & investigations</h3><p>Notes and experiments from ongoing work across software and cybersecurity, shared as they become useful and reproducible.</p></div><b>＋</b></div><div><span>03</span><div><small>WRITING & IDEAS</small><h3>Essays, reflections & long-form thinking</h3><p>Essays and reflections on technology, creativity, storytelling, and the questions behind the work.</p></div><b>＋</b></div></div></section>
-<section class="wrap contact" id="contact"><p class="eyebrow">06 — THE NEXT CONVERSATION</p><h2>Contact</h2><a class="button" href="mailto:hasansaymon819@gmail.com">Get in touch ↗</a><div class="social"><a href="https://github.com/Samstatix" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/saymon-hasan-472a802b9/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://www.instagram.com/sam.statix/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="https://www.facebook.com/sammuel.sam.100/" target="_blank" rel="noreferrer">FACEBOOK ↗</a><a href="mailto:hasansaymon819@gmail.com">EMAIL ↗</a></div></section>
-</main><footer class="wrap footer"><a class="logo" href="#home">sam<span>.</span></a><small>BANGLADESH</small><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> SAYMON HASAN</small></footer><script src="script.js"></script></body></html>
+<section class="wrap" id="projects"><small>Games &amp; software</small><h2>Things I did</h2>
+<a id="game" class="row" href="https://breakingpointgame.netlify.app/"><div><small>Game development</small><h3>Breaking Point ↗</h3></div><p>A dark fantasy roguelike RPG where the Tower changes with each climb. Follow the development or sign up to playtest.</p></a>
+<a class="row" id="research" href="https://github.com/Samstatix/CyberBreach"><div><small>Cybersecurity &amp; research</small><h3>CyberBreach ↗</h3></div><p>A cybersecurity learning platform with browser labs, incident response scenarios and capture-the-flag challenges.</p></a>
+<div class="row"><div><small>Team collaboration</small><h3>CollabCircle</h3></div><p>A project exploring how teams share ideas and coordinate work.</p></div>
+<a class="row" href="https://github.com/Samstatix/PropCorp"><div><small>Web development</small><h3>PropCorp ↗</h3></div><p>A web application with a Python server and SQL database.</p></a>
+
+</section>
+<section class="band" id="writing"><div class="wrap split"><img loading="lazy" src="assets/veil-cover-blade.webp?v=original" alt="The gilded veil and hidden blade cover">
+<div><small>Books · Releasing soon</small><h2>Veil of the Unlived</h2><p>In Aren’s world, stars measure what a person might become. How much would you trust them to tell you about someone you love?</p>
+<div class="actions"><a class="btn" href="veil-of-the-unlived.html">About the novel</a><a class="btn" href="early-access.html">Early access</a></div>
+<a href="veil-of-the-unlived.html#dedication">Read the dedication →</a></div></div></section>
+<section class="wrap split" id="sports"><div><small>Outside class</small><h2>Interests</h2><div class="interests"><h3>Basketball</h3><h3>Chess</h3></div></div>
+<div>
+<details id="creative"><summary>Artwork &amp; design</summary><p><a href="veil-of-the-unlived.html#about-the-story">See both cover designs for Veil of the Unlived ↗</a></p></details>
+<details id="music"><summary>Music</summary><p>Original songs and collaborations will appear here as I release them.</p></details>
+<details id="merch"><summary>Merch</summary><p>No items available yet.</p></details>
+</div></section>
+</main>
+<footer id="contact"><a href="mailto:hasansaymon819@gmail.com">hasansaymon819@gmail.com ↗</a><div class="links"><a href="https://www.facebook.com/sammuel.sam.100/">Facebook</a><a href="https://www.instagram.com/sam.statix/">Instagram</a><a href="#home">Top ↑</a></div></footer>
+<script>
+const nav=document.querySelector('nav'),menu=nav.querySelector('button');
+function toggle(open){
+ nav.classList.toggle('open',open);
+ menu.setAttribute('aria-expanded',String(open));
+ menu.textContent=open?'Close −':'Menu +';
+}
+menu.onclick=()=>toggle(!nav.classList.contains('open'));
+function reveal(hash){
+ const el=document.getElementById(hash.slice(1));
+ if(el instanceof HTMLDetailsElement)el.open=true;
+ nav.querySelectorAll('a').forEach(link=>link.classList.toggle('active',link.hash===(hash||'#home')));
+}
+nav.onclick=e=>{if(e.target.tagName==='A'){toggle(false);reveal(e.target.hash)}};
+window.onhashchange=()=>reveal(location.hash);
+reveal(location.hash);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const roles=['Developer','Musician','Artist','Writer'];
+ let i=0;
+ const role=document.querySelector('.role');
+ const motion=document.getElementById('motion');
+ let paused=false;
+ motion.hidden=false;
+ motion.onclick=()=>{paused=!paused;motion.textContent=paused?'Resume':'Pause'};
+ setInterval(()=>{
+  if(paused||document.hidden||scrollY>innerHeight)return;
+  role.textContent=roles[i=(i+1)%roles.length];
+  role.animate([{opacity:0,transform:'translateY(7px)'},{opacity:1,transform:'none'}],{duration:450});
+  
+ },2800);
+ const observer=new IntersectionObserver(items=>items.forEach(item=>{
+  if(item.isIntersecting){item.target.classList.add('show');observer.unobserve(item.target)}
+ }));
+ document.querySelectorAll('.row,.split').forEach(el=>observer.observe(el));
+}
+</script></body></html>
