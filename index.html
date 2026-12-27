@@ -1,24 +1,122 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090c0f"><meta name="description" content="Saymon Hasan — software, cybersecurity, music, writing, research and creative work.">
-<title>Sam — A collection of things I've made</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261228-hero-fix"></head><body>
-<header class="topbar"><a class="logo" href="#home">sam<span>.</span></a><button class="menu" aria-label="Open navigation" aria-expanded="false">☰</button><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#music">Music</a><a href="#writing">Writing</a><a href="#creative">Creative</a><a href="#research">Research</a><a class="nav-cta" href="#contact">Contact ↗</a></nav></header>
+<title>Saymon Hasan · Sam Statix</title>
+<meta name="description" content="Veil of the Unlived, Breaking Point and software projects by Saymon Hasan.">
+<style>
+*{box-sizing:border-box}
+html{background:#090f14;color:#eee8de;scroll-behavior:smooth;scroll-padding-top:75px}
+body,h1,h2,p{margin:0}
+body{font:19px/1.55 Georgia,serif}
+a{color:inherit;text-decoration:none;transition:.3s}
+header,nav,.actions,footer,.row{display:flex;align-items:center;gap:2vw}
+header,footer,.row{justify-content:space-between}
+header{position:fixed;inset:0 0 auto;z-index:5;padding:20px 4%;background:linear-gradient(#060c12f5,transparent)}
+header.solid{background:#080f16f5}
+nav,.btn,small,button,.scroll,footer{font:bold 12px/1.5 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+.brand{font:bold 14px Georgia;letter-spacing:.16em;display:flex;align-items:center;gap:14px}
+.brand:before{content:"";width:22px;height:30px;border:1px solid #dfac75;border-radius:50% 50% 0 0;background:radial-gradient(circle,#f5c285 25%,transparent 29%);box-shadow:inset 0 0 0 3px #10161c,inset 0 0 0 4px #926443}
+small,a:hover,button:hover{color:#f2b071}
+small{letter-spacing:.21em}
+.hero{position:relative;min-height:100svh;display:grid;align-content:center;padding:130px 8% 100px;overflow:hidden;isolation:isolate}
+.scene,.hero:after,#embers{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.scene{background:center/cover url(assets/sunset.webp);animation:drift 25s ease-in-out infinite alternate}
+.hero:after{content:"";background:linear-gradient(90deg,#040b12b0,transparent 75%),linear-gradient(transparent 68%,#090f14);z-index:-1}
+#embers{z-index:-1}
+h1,h2{font-family:'Times New Roman',serif;line-height:.85;letter-spacing:-.06em;text-transform:uppercase}
+h1{font-size:clamp(72px,10vw,190px);margin:22px 0 30px;text-shadow:0 3px 30px #0006}
+h2{font-size:clamp(42px,6vw,115px);margin:22px 0}
+p{color:#c8c8c6;max-width:36em;margin:1em 0}
+.hero p{font-size:clamp(20px,2vw,32px);margin:0 0 30px;color:#e8e3db}
+.actions,footer{flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;border:1px solid #ffffff45;padding:15px 21px;background:#080e1680;color:white}
+.btn:first-child{background:linear-gradient(115deg,#8e3927,#c6552c);border-color:#ec935a}
+.btn:hover{transform:translateY(-4px);box-shadow:0 6px 30px #ed683940;color:white;border-color:#ffbf88}
+button{background:none;border:0;color:inherit;cursor:pointer}
+.scroll,button{position:absolute;bottom:28px;font-size:10px;color:#c5c6c6}
+.scroll{left:8%}button{right:5%}
+section:not(.hero),footer{padding:8vw 8%;border-top:1px solid #ffffff1e}
+#writing{display:grid;grid-template-columns:1fr 1.2fr;gap:6vw;align-items:center;background:radial-gradient(ellipse at 24% 45%,#233e3c,transparent 56%)}
+.cover{display:block;margin:auto;width:min(75%,355px);transform:perspective(1100px) rotateY(14deg) rotateZ(-3deg);box-shadow:-15px 24px 55px #0009;transition:.7s}
+.cover:hover{transform:perspective(1100px) rotateY(0) scale(1.04)}
+img{width:100%;display:block}
+.row{border-top:1px solid #ffffff30;padding:25px 0;flex-wrap:wrap}
+.row strong{font:normal clamp(26px,3vw,58px) Georgia}
+.row span{color:#b6baba;font:16px/1.6 Arial;max-width:50%}
+a.row:hover{padding-left:12px;background:#ffffff04}
+#game{background:linear-gradient(90deg,#060d13fa,#08111a55),url(assets/sunset.webp) center 55%/cover}
+footer{padding-block:50px}
+@keyframes drift{to{transform:scale(1.09)}}
+@keyframes rise{from{opacity:0;transform:translateY(32px)}}
+.intro,.revealed{animation:rise 1s ease-out both}
+.paused .scene{animation-play-state:paused}
+@media(max-width:740px){
+header{padding:16px 5%}.brand{font-size:0;gap:0}nav{gap:3vw;font-size:10px;letter-spacing:.08em}
+.scene{background-position:69% center}
+.hero{align-content:end;padding-inline:6%;padding-bottom:110px}
+.hero:after{background:linear-gradient(transparent 15%,#050b1380 46%,#090f14 99%)}
+h1{font-size:19vw}.hero p{font-size:18px}
+.btn{font-size:10px;padding:14px 12px}.actions{gap:9px}
+#writing{grid-template-columns:1fr;gap:45px}.cover{width:57%}
+section:not(.hero){padding:75px 6%}.row{display:grid;gap:8px}.row span{max-width:none}
+small{font-size:10px}footer{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}button{display:none}}
+</style></head>
+<body id="home">
+<header><a href="#home" class="brand" aria-label="Sam Statix home">SAM STATIX</a>
+<nav><a href="#writing">Books</a><a href="#game">Game</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
 <main>
-<section class="hero wrap" id="home"><div class="hero-copy"><p class="eyebrow"><i></i> PERSONAL PORTFOLIO · BANGLADESH</p><h1>Curious by nature.<br><em>Creating</em> by instinct.</h1><p class="lead">I'm Saymon Hasan — a developer, cybersecurity enthusiast, musician, and writer. I like making things, taking them apart, and finding new ways to bring ideas to life.</p><div class="actions"><a class="button" href="#projects">Explore my work ↘</a><a class="underlink" href="#about">A little about me ↗</a></div><div class="micro">SOFTWARE · SOUND · STORIES</div></div><div class="hero-visual"><div class="orbit o1"></div><div class="orbit o2"></div><div class="monogram">S<span>.</span></div><small>IDEAS IN PROGRESS</small><b>✳</b></div><div class="hero-foot"><span>01 / A LIVING ARCHIVE</span><span>SCROLL TO EXPLORE ↓</span></div></section>
-<section class="wrap about section" id="about"><p class="eyebrow">A QUICK INTRODUCTION</p><div class="two-col"><h2>One person.<br><em>Many rabbit holes.</em></h2><div><p class="lead">I don't really fit into one box — and I don't want to.</p><p>Some days I'm building software or exploring cybersecurity. Other days I'm writing fiction, working on music, sketching ideas, or learning something completely unrelated. This is where those different sides meet.</p><a class="underlink" href="https://github.com/Samstatix" target="_blank" rel="noreferrer">Find me on GitHub ↗</a></div></div><div class="chips"><span>DEVELOPMENT</span><span>CYBERSECURITY</span><span>MUSIC</span><span>WRITING</span><span>DESIGN</span><span>RESEARCH</span></div></section>
-<section class="wrap section" id="projects"><div class="section-head"><div><p class="eyebrow">01 — BUILT WITH INTENTION</p><h2>Selected <em>projects.</em></h2></div><p>Experiments, products, and ideas turned into something tangible.</p></div><div class="cards">
-<article class="project"><a class="art cyber" href="https://github.com/Samstatix/CyberBreach" target="_blank" rel="noreferrer"><small>CYBERSECURITY / LEARNING PLATFORM</small><div class="cyber-ring"></div><strong>CYBER<br>BREACH<span>.</span></strong><b>↗</b></a><div class="project-meta"><div><small>INDEPENDENT PRODUCT</small><h3>CyberBreach</h3></div><label>Active development</label></div><p>A cybersecurity learning platform built to take learners from fundamentals to hands-on practice through guided courses, CTF challenges, browser labs, incident-response scenarios, teams, and competitions.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span></div><a class="textlink" href="https://github.com/Samstatix/CyberBreach" target="_blank" rel="noreferrer">Explore repository ↗</a></article>
-<article class="project"><a class="art collab" href="https://github.com/Samstatix" target="_blank" rel="noreferrer"><small>COLLABORATION / EXPERIMENT</small><div class="bubbles"><i></i><i></i><i></i></div><strong>collab<br>circle.</strong><b>↗</b></a><div class="project-meta"><div><small>PROJECT</small><h3>CollabCircle</h3></div><label>In development</label></div><p>A collaborative project exploring how people coordinate, exchange ideas, and build together. More about its approach, development, and outcomes will be shared as the project takes shape.</p><div class="tags"><span>Collaboration</span><span>Experimentation</span></div><a class="textlink" href="https://github.com/Samstatix" target="_blank" rel="noreferrer">Project updates ↗</a></article>
-<article class="project"><a class="art prop" href="https://github.com/Samstatix/PropCorp" target="_blank" rel="noreferrer"><small>SOFTWARE / WEB APPLICATION</small><strong>PROP<br>CORP<span>_</span></strong><b>↗</b></a><div class="project-meta"><div><small>SOFTWARE PROJECT</small><h3>PropCorp</h3></div><label>Repository</label></div><p>A software project with a Python server, SQL database components, and a web interface.</p><div class="tags"><span>Python</span><span>SQL</span><span>Web</span></div><a class="textlink" href="https://github.com/Samstatix/PropCorp" target="_blank" rel="noreferrer">Explore repository ↗</a></article>
-<article class="project more"><div class="plus">＋</div><small>THE NEXT THING</small><h3>More in the works.</h3><p>More experiments, applications, and collaborations will find their place here as they take shape.</p><a class="textlink" href="https://github.com/Samstatix" target="_blank" rel="noreferrer">Browse all repositories ↗</a></article>
-</div></section>
-<section class="band" id="music"><div class="wrap"><div class="section-head"><div><p class="eyebrow">02 — MADE OF SOUND</p><h2>Music & <em>audio.</em></h2></div><p>Songs, sounds, collaborations, and pieces that deserve a place of their own.</p></div><div class="music"><div class="vinyl"><div class="label">SIDE<br><b>A</b></div></div><div><small class="eyebrow">THE LISTENING ROOM</small><h3>Every track has<br>a <em>story.</em></h3><p>Music is another part of my creative practice. A curated selection of recordings, experiments, and collaborations will appear here as they are ready to share.</p><span class="soon">TRACKLIST / COMING SOON</span></div></div><div class="band-foot"><span>ORIGINALS · COLLABORATIONS · PRODUCTION</span><span>VOLUME 001 — TBA</span></div></div></section>
-<section class="wrap section" id="writing"><div class="section-head"><div><p class="eyebrow">03 — WORLDS & WORDS</p><h2>Books & <em>writing.</em></h2></div><p>Fiction, manuscripts, ideas, and the worlds that refuse to leave my head.</p></div><a class="novel-card" href="veil-of-the-unlived.html"><div class="mini-cover"><img src="assets/veil-cover-arches.webp" alt="Veil of the Unlived — cover artwork with a golden sun framed by three arches"></div><div class="novel-copy"><small class="eyebrow">FEATURED NOVEL · RELEASING SOON</small><h3>Veil of the <em>Unlived.</em></h3><p>A story about memory, identity, grief, and the things we cannot bring back. Step behind the veil — without knowing what waits on the other side.</p><span class="soon">DISCOVER THE NOVEL ↗</span></div><span class="novel-arrow">↗</span></a><p class="note">More books, short fiction, reading notes, and writing experiments will be added here.</p></section>
-<section class="wrap section" id="creative"><div class="section-head"><div><p class="eyebrow">04 — VISUAL EXPERIMENTS</p><h2>Art, design & <em>everything else.</em></h2></div><p>A home for visual ideas, posters, graphics, concepts, and things made just to see what happens.</p></div><div class="creative-grid"><div class="tile t1"><small>01 / VISUALS</small><div class="shape"></div><h3>Artwork &<br>experiments</h3><span>ILLUSTRATION · DIGITAL ART</span></div><div class="tile t2"><small>02 / DESIGN</small><strong>FORM<br>FOLLOWS<br><em>FEELING.</em></strong><h3>Graphic design</h3><span>POSTERS · LAYOUT · BRANDING</span></div><div class="tile t3"><small>03 / OBJECTS</small><div class="rings"><i></i><i></i><i></i></div><h3>Other creations</h3><span>CONCEPTS · MERCH · ODDITIES</span></div></div><p class="note">A growing collection of visual experiments, design work, and finished pieces. Selected works will be added as the gallery takes shape.</p></section>
-<section class="wrap section" id="research"><div class="section-head"><div><p class="eyebrow">05 — QUESTIONS WORTH ASKING</p><h2>Research & <em>ideas.</em></h2></div><p>A record of the questions I explore, the things I investigate, and what I learn along the way.</p></div><div class="research-list"><a href="https://github.com/Samstatix/CyberBreach" target="_blank" rel="noreferrer"><span>01</span><div><small>CYBERSECURITY</small><h3>Building accessible, practical security learning</h3><p>Learning design, browser-based practice, CTF challenges, and defensive thinking.</p></div><b>↗</b></a><div><span>02</span><div><small>TECHNICAL RESEARCH</small><h3>Experiments, notes & investigations</h3><p>Notes and experiments from ongoing work across software and cybersecurity, shared as they become useful and reproducible.</p></div><b>＋</b></div><div><span>03</span><div><small>WRITING & IDEAS</small><h3>Essays, reflections & long-form thinking</h3><p>Essays and reflections on technology, creativity, storytelling, and the questions behind the work.</p></div><b>＋</b></div></div></section>
-<section class="wrap contact" id="contact"><p class="eyebrow">06 — THE NEXT CONVERSATION</p><h2>Have an idea?<br><em>Let's make something.</em></h2><p>For collaborations, projects, music, conversations, or just a good question.</p><a class="button" href="mailto:hasansaymon819@gmail.com">Get in touch ↗</a><div class="social"><a href="https://github.com/Samstatix" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/saymon-hasan-472a802b9/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://www.instagram.com/sam.statix/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="https://www.facebook.com/sammuel.sam.100/" target="_blank" rel="noreferrer">FACEBOOK ↗</a><a href="mailto:hasansaymon819@gmail.com">EMAIL ↗</a></div></section>
-</main><footer class="wrap footer"><a class="logo" href="#home">sam<span>.</span></a><small>MADE WITH CURIOSITY, IN BANGLADESH.</small><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> SAYMON HASAN</small></footer><script src="script.js"></script></body></html>
+<section class="hero" id="about">
+<div class="scene"></div><canvas id="embers" aria-hidden="true"></canvas>
+<div class="intro"><small>Sam Statix · Bangladesh</small>
+<h1>Saymon<br>Hasan</h1>
+<p>Dark fantasy, games &amp; software.</p>
+<div class="actions"><a class="btn" href="veil-of-the-unlived.html">Veil of the Unlived</a><a class="btn" href="#projects">View projects</a></div></div>
+<a href="#writing" class="scroll">Books ↓</a><button type="button">Ⅱ Pause motion</button>
+</section>
+<section id="writing">
+<a class="cover" href="veil-of-the-unlived.html"><img src="assets/veil-cover-arches.webp?v=original" alt="Veil of the Unlived — suspended sun cover"></a>
+<div><small>Books · Releasing soon</small><h2>Veil of the<br>Unlived</h2>
+<p>What can a record of someone’s life tell you about the things they never said aloud?</p>
+<div class="actions"><a class="btn" href="veil-of-the-unlived.html">About the novel</a><a class="btn" href="early-access.html">Early access</a></div>
+<p><a href="veil-of-the-unlived.html#dedication">Read the dedication →</a></p></div>
+</section>
+<section id="game"><small>Game · In development</small><h2>Breaking<br>Point</h2><p>A dark fantasy roguelike RPG. Each climb through the Tower changes the encounters ahead.</p>
+<div class="actions"><a class="btn" href="https://breakingpointgame.netlify.app/">Visit the game ↗</a><a class="btn" href="https://breakingpointgame.netlify.app/#playtest">Playtesting ↗</a></div></section>
+<section id="projects"><small>Software &amp; research</small><h2>Projects</h2>
+<a class="row" href="https://github.com/Samstatix/CyberBreach"><strong>CyberBreach ↗</strong><span>Cybersecurity courses, browser labs and capture-the-flag challenges.</span></a>
+<a class="row" href="https://github.com/Samstatix/PropCorp"><strong>PropCorp ↗</strong><span>Web application with a Python server and SQL database.</span></a>
+<div class="row"><strong>CollabCircle</strong><span>Team collaboration tools in development.</span></div>
+<div class="row" id="research"><strong>Research</strong><span>Notes coming soon.</span></div>
+<div class="row" id="music"><strong>Music</strong><span>Recordings coming soon.</span></div>
+<a class="row" id="creative" href="veil-of-the-unlived.html#about-the-story"><strong>Cover art ↗</strong><span>Two designs for Veil of the Unlived.</span></a>
+</section></main>
+<footer id="contact"><a href="mailto:hasansaymon819@gmail.com">hasansaymon819@gmail.com</a><a href="https://github.com/Samstatix">GitHub</a><a href="https://www.linkedin.com/in/saymon-hasan-472a802b9/">LinkedIn</a><a href="https://www.instagram.com/sam.statix/">Instagram</a><a href="https://www.facebook.com/sammuel.sam.100/">Facebook</a><a href="#home">Top ↑</a></footer>
+<script>
+const header=document.querySelector('header'), canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),toggle=document.querySelector('button');
+function scrollHeader(){header.classList.toggle('solid',scrollY>40)}
+onscroll=scrollHeader;scrollHeader();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const sparks=Array.from({length:85},()=>[Math.random(),Math.random(),Math.random()*1.8+.3]);
+function resize(){canvas.width=canvas.clientWidth;canvas.height=canvas.clientHeight}
+onresize=resize;resize();
+let paused=false,time=0,last=0;
+function frame(now){
+ requestAnimationFrame(frame);
+ if(paused||reduce.matches||scrollY>canvas.height||now-last<32)return;
+ time+=Math.min(60,now-last)/1000;last=now;
+ ctx.clearRect(0,0,canvas.width,canvas.height);
+ ctx.fillStyle='#ffa769';ctx.shadowColor='#f65a20';ctx.shadowBlur=7;
+ for(const [x,y,r] of sparks){
+ ctx.globalAlpha=.38+.32*Math.sin(time*r+x*55);
+ ctx.fillRect(canvas.width*x+18*Math.sin(time*.6+y*40),canvas.height*(1-(y+time*r*.025)%1),r,r*1.7)
+ }
+}
+requestAnimationFrame(frame);
+toggle.onclick=()=>{paused=!paused;document.body.classList.toggle('paused',paused);toggle.textContent=paused?'▶ Resume motion':'Ⅱ Pause motion'};
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{
+ if(e.isIntersecting){if(!paused)e.target.classList.add('revealed');observer.unobserve(e.target)}
+}));
+document.querySelectorAll('section:not(.hero)>div,.row').forEach(el=>observer.observe(el));
+</script></body></html>

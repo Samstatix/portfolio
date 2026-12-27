@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Early access · Veil of the Unlived</title>
+<meta name="description" content="Veil of the Unlived, Breaking Point and software projects by Saymon Hasan.">
+<style>
+*{box-sizing:border-box}
+html{background:#090f14;color:#eee8de;scroll-behavior:smooth;scroll-padding-top:75px}
+body,h1,h2,p{margin:0}
+body{font:19px/1.55 Georgia,serif}
+a{color:inherit;text-decoration:none;transition:.3s}
+header,nav,.actions,footer,.row{display:flex;align-items:center;gap:2vw}
+header,footer,.row{justify-content:space-between}
+header{position:fixed;inset:0 0 auto;z-index:5;padding:20px 4%;background:linear-gradient(#060c12f5,transparent)}
+header.solid{background:#080f16f5}
+nav,.btn,small,button,.scroll,footer{font:bold 12px/1.5 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+.brand{font:bold 14px Georgia;letter-spacing:.16em;display:flex;align-items:center;gap:14px}
+.brand:before{content:"";width:22px;height:30px;border:1px solid #dfac75;border-radius:50% 50% 0 0;background:radial-gradient(circle,#f5c285 25%,transparent 29%);box-shadow:inset 0 0 0 3px #10161c,inset 0 0 0 4px #926443}
+small,a:hover,button:hover{color:#f2b071}
+small{letter-spacing:.21em}
+.hero{position:relative;min-height:100svh;display:grid;align-content:center;padding:130px 8% 100px;overflow:hidden;isolation:isolate}
+.scene,.hero:after,#embers{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.scene{background:center/cover url(assets/sunset.webp);animation:drift 25s ease-in-out infinite alternate}
+.hero:after{content:"";background:linear-gradient(90deg,#040b12b0,transparent 75%),linear-gradient(transparent 68%,#090f14);z-index:-1}
+#embers{z-index:-1}
+h1,h2{font-family:'Times New Roman',serif;line-height:.85;letter-spacing:-.06em;text-transform:uppercase}
+h1{font-size:clamp(72px,10vw,190px);margin:22px 0 30px;text-shadow:0 3px 30px #0006}
+h2{font-size:clamp(42px,6vw,115px);margin:22px 0}
+p{color:#c8c8c6;max-width:36em;margin:1em 0}
+.hero p{font-size:clamp(20px,2vw,32px);margin:0 0 30px;color:#e8e3db}
+.actions,footer{flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;border:1px solid #ffffff45;padding:15px 21px;background:#080e1680;color:white}
+.btn:first-child{background:linear-gradient(115deg,#8e3927,#c6552c);border-color:#ec935a}
+.btn:hover{transform:translateY(-4px);box-shadow:0 6px 30px #ed683940;color:white;border-color:#ffbf88}
+button{background:none;border:0;color:inherit;cursor:pointer}
+.scroll,button{position:absolute;bottom:28px;font-size:10px;color:#c5c6c6}
+.scroll{left:8%}button{right:5%}
+section:not(.hero),footer{padding:8vw 8%;border-top:1px solid #ffffff1e}
+#writing{display:grid;grid-template-columns:1fr 1.2fr;gap:6vw;align-items:center;background:radial-gradient(ellipse at 24% 45%,#233e3c,transparent 56%)}
+.cover{display:block;margin:auto;width:min(75%,355px);transform:perspective(1100px) rotateY(14deg) rotateZ(-3deg);box-shadow:-15px 24px 55px #0009;transition:.7s}
+.cover:hover{transform:perspective(1100px) rotateY(0) scale(1.04)}
+img{width:100%;display:block}
+.row{border-top:1px solid #ffffff30;padding:25px 0;flex-wrap:wrap}
+.row strong{font:normal clamp(26px,3vw,58px) Georgia}
+.row span{color:#b6baba;font:16px/1.6 Arial;max-width:50%}
+a.row:hover{padding-left:12px;background:#ffffff04}
+#game{background:linear-gradient(90deg,#060d13fa,#08111a55),url(assets/sunset.webp) center 55%/cover}
+footer{padding-block:50px}
+@keyframes drift{to{transform:scale(1.09)}}
+@keyframes rise{from{opacity:0;transform:translateY(32px)}}
+.intro,.revealed{animation:rise 1s ease-out both}
+.paused .scene{animation-play-state:paused}
+@media(max-width:740px){
+header{padding:16px 5%}.brand{font-size:0;gap:0}nav{gap:3vw;font-size:10px;letter-spacing:.08em}
+.scene{background-position:69% center}
+.hero{align-content:end;padding-inline:6%;padding-bottom:110px}
+.hero:after{background:linear-gradient(transparent 15%,#050b1380 46%,#090f14 99%)}
+h1{font-size:19vw}.hero p{font-size:18px}
+.btn{font-size:10px;padding:14px 12px}.actions{gap:9px}
+#writing{grid-template-columns:1fr;gap:45px}.cover{width:57%}
+section:not(.hero){padding:75px 6%}.row{display:grid;gap:8px}.row span{max-width:none}
+small{font-size:10px}footer{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}button{display:none}}
+</style></head>
+<body><main class="hero"><div class="scene" style="animation:none"></div><div class="intro"><a href="veil-of-the-unlived.html">← Veil of the Unlived</a><h1 style="font-size:min(16vw,115px)">Early<br>access</h1><p style="max-width:28em;font-size:20px">Send your name and a note if you’d like to read an early draft. The reading date and number of places are still open.</p><div class="actions"><a class="btn" href="mailto:hasansaymon819@gmail.com?subject=Veil%20of%20the%20Unlived%20%E2%80%94%20Early%20Access&body=Hello%2C%0A%0AI'd%20love%20to%20hear%20about%20early%20access%20and%20release%20updates%20for%20Veil%20of%20the%20Unlived.%0A%0AName%3A%0A">Open email draft ↗</a></div><p style="font:16px Arial;margin-top:25px">hasansaymon819@gmail.com</p></div></main></body></html>
