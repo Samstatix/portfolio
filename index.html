@@ -15,21 +15,22 @@ a:hover,summary:hover,nav a.active{color:var(--warm)}
 header{position:sticky;top:0;z-index:5;background:#0b0e13f5;border-bottom:1px solid var(--line)}
 nav,.links,.actions,footer{display:flex;align-items:center;flex-wrap:wrap;gap:20px}
 nav,.wrap,footer{width:min(84%,1240px);margin:auto}
-nav{justify-content:space-between;min-height:74px}
+nav{justify-content:space-between;min-height:60px}
 nav a,small,.btn,.links a,footer,button{font:600 12px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em}
 nav a{color:#d5cfca;padding:10px 0}
 small{display:block;color:var(--warm);letter-spacing:.21em}
 #motion:not([hidden]){display:inline-block;font-size:10px;color:var(--muted);cursor:pointer;padding:5px 0}button{display:none;background:none;border:0;color:inherit}
 .hero{background:radial-gradient(ellipse at 78% 44%,#63312388,transparent 39%),linear-gradient(130deg,#0c1017,#14151b 60%,#100f12);border-bottom:1px solid var(--line)}
 .hero .wrap,.split{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:6vw}
-.hero .wrap{min-height:clamp(620px,calc(100svh - 75px),990px);padding-block:65px}
+.hero .wrap{min-height:min(820px,calc(100svh - 61px));padding-block:clamp(24px,5vh,54px)}
 h1,h2,h3,summary,.role{font-family:Georgia,'Times New Roman',serif}
 h1,h2{letter-spacing:-.055em;line-height:.94;margin:20px 0}
-h1{font-size:clamp(72px,10.8vw,164px);text-transform:uppercase}
+h1{font-size:min(6.7vw,11svh,96px);text-transform:uppercase}
 h1 span{color:#de7449}
 h2{font-size:clamp(44px,5.6vw,90px)}
 h3,summary,.role{font-size:clamp(24px,2.5vw,40px);line-height:1.2;font-weight:400}
-.role{color:#eeb48b;min-height:1.25em}
+.roles{display:flex;align-items:center;gap:12px}
+.role{font-size:clamp(21px,2vw,28px);width:5.1em;color:#eeb48b;min-height:1.25em}
 p{color:var(--muted);max-width:49ch;margin:20px 0}
 .actions{gap:12px;margin:32px 0}
 .btn{border:1px solid #ffffff42;padding:15px 20px;font-size:11px}
@@ -38,7 +39,7 @@ p{color:var(--muted);max-width:49ch;margin:20px 0}
 .links a{font-size:11px;color:#bdb6ac}
 .links a:hover{color:var(--warm)}
 .feature{display:grid;justify-items:center;text-align:center;gap:24px}
-.feature img{width:min(24vw,360px,41vh);height:auto;box-shadow:-10px 15px 55px #0009;transform:perspective(1000px) rotateY(-9deg);transition:transform .65s}
+.feature img{width:min(21vw,285px,34svh);height:auto;box-shadow:-10px 15px 55px #0009;transform:perspective(1000px) rotateY(-9deg);transition:transform .65s}
 .feature:hover img{transform:perspective(1000px) translateY(-7px)}
 .feature small{font-size:10px}
 section.wrap,.band,footer{padding-block:clamp(65px,8vw,130px)}
@@ -60,21 +61,48 @@ footer a{overflow-wrap:anywhere}
 @keyframes enter{from{opacity:0;transform:translateY(15px)}}
 @media(prefers-reduced-motion:no-preference){.intro,.feature,.show,details[open] p{animation:enter .7s ease-out both}.feature{animation-delay:.14s}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.intro,.feature,.split>*{min-width:0}
+.intro p{font-size:16px;line-height:1.55;margin:15px 0}
+.intro .actions{margin:21px 0}
+.intro h1{margin:14px 0;line-height:1}
+.hero small{font-size:11px}
+@media(max-width:1050px){nav{gap:10px}nav a{font-size:10px}}
 @media(max-width:900px){nav,.wrap,footer{width:89%}nav a{font-size:10px}.hero .wrap,.split{gap:4vw}.btn{padding:13px;letter-spacing:.08em}}
-@media(max-width:740px){
+@media(max-width:820px){
 nav{min-height:60px;gap:0;justify-content:space-between}
 nav button{display:block;cursor:pointer;padding:15px 0}
 nav:not(.open) a:not(:first-child){display:none}
+nav.open{max-height:85svh;overflow:auto}
 nav.open a:not(:first-child){width:100%;order:2;padding:12px 0}
 .hero .wrap,.split,.row{grid-template-columns:1fr}
-.hero .wrap{gap:70px;padding-block:65px}
+.hero .wrap{min-height:0;gap:32px;padding-block:32px}
 .hero{background:radial-gradient(ellipse at 52% 78%,#532b22aa,transparent 41%),#0e1118}
-h1{font-size:20vw}
-.feature img{width:min(58vw,300px)}
+h1{font-size:min(12vw,62px)}
+.feature img{width:min(44vw,200px)}
 .row{gap:14px}
 .links{gap:14px}.links a{font-size:10px}
 .actions{gap:9px}.btn{font-size:10px}
 #writing img{width:56%;margin-bottom:25px}
+}
+@media(max-width:820px){
+.hero small{font-size:10px;letter-spacing:.14em}
+.hero .wrap{max-width:550px}
+.hero .feature{gap:12px}
+.intro .links{gap:12px}
+.intro .btn{padding:12px 10px;letter-spacing:.05em}
+.intro p{font-size:15px}
+.row,.split{overflow-wrap:anywhere}
+}
+@media(min-width:600px) and (max-width:820px){
+.hero .wrap{max-width:none;grid-template-columns:1.5fr 1fr;gap:3vw;padding-block:48px}
+.intro h1{font-size:7vw}
+.feature img{width:min(25vw,180px)}
+}
+@media(max-height:600px) and (min-width:600px){
+.hero .wrap{padding-block:20px}
+.intro h1{font-size:min(6vw,9svh);margin:8px 0}
+.intro p,.intro .actions{margin:10px 0}
+.feature img{width:min(23vw,35svh)}
 }
 </style></head>
 <body id="home">
@@ -83,8 +111,8 @@ h1{font-size:20vw}
 <main>
 <section class="hero"><div class="wrap">
 <div class="intro" id="about"><small>Saymon Hasan &nbsp; / &nbsp; Bangladesh</small>
-<h1>Hey, I’m<br>Sam<span>.</span></h1>
-<div class="role">Developer</div><button id="motion" hidden>Pause</button>
+<h1>Hey,&nbsp;I’m<br>Sam<span>.</span></h1>
+<div class="roles"><div class="role">Developer</div><button id="motion" hidden>Pause</button></div>
 <p>I study computer science and engineering at IUBAT. I make games, write fiction and play music. In my free time, I play basketball and chess.</p>
 <div class="actions"><a class="btn" href="#projects">Things I did ↓</a><a class="btn" href="https://breakingpointgame.netlify.app/">Breaking Point ↗</a></div>
 <div class="links"><a href="https://github.com/Samstatix">GitHub</a><a href="https://www.linkedin.com/in/saymon-hasan-472a802b9/">LinkedIn</a><a href="https://www.instagram.com/sam.statix/">Instagram</a><a href="mailto:hasansaymon819@gmail.com">Email</a></div></div>
@@ -136,9 +164,9 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
  setInterval(()=>{
   if(paused||document.hidden||scrollY>innerHeight)return;
   role.textContent=roles[i=(i+1)%roles.length];
-  role.animate([{opacity:0,transform:'translateY(7px)'},{opacity:1,transform:'none'}],{duration:450});
+  role.animate([{opacity:0,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:180});
   
- },2800);
+ },1400);
  const observer=new IntersectionObserver(items=>items.forEach(item=>{
   if(item.isIntersecting){item.target.classList.add('show');observer.unobserve(item.target)}
  }));
